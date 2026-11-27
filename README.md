@@ -10,6 +10,7 @@
 
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
+| [**raggit**](https://github.com/KYUHEON-LEE-94/raggit-showcase) · [데모](https://raggit-site.vercel.app) | 작은 회사·학원용 오프라인 RAG 솔루션. GPU 없는 24GB 미니 PC를 목표로 한국어 키워드+벡터 통합 검색, 근거 있는 로컬 LLM 답변. 병목 측정으로 CPU 답변 46초 → 16~31초 (코드 비공개, 설계·실측 공개) | Python · FastAPI · SQLite · Ollama |
 | [**먼종별**](https://github.com/KYUHEON-LEE-94/meonjongbyeol) · [운영 중](https://meonjongbyeol.vercel.app) | 디스코드 게임 커뮤니티 전용 내전·스팀·디스코드 활동·롤 랭킹 서비스 (구 롤체 컴퍼니). Riot API 재시도 백오프, GitHub Actions 누락 실측 후 cron-job.org로 트리거 일원화, 알림 중복 발송 방지 | Next.js · Supabase · Vercel |
 | [**월루농가**](https://github.com/KYUHEON-LEE-94/farmAndHouse) · [플레이](https://farm-and-house.vercel.app) | 근무 시간을 사계절로 나눈 농사·낚시·3D 집 꾸미기 게임. 설계 문서 → 구현 → 테스트로 AI 페어 프로그래밍 | Next.js · three.js · Electron |
 | [**MSA 이커머스 백엔드**](https://github.com/KYUHEON-LEE-94/sparta-java-final) | 판매자·구매자 제품 등록·검색 흐름을 MSA로 설계·구현, Kafka·Redis 비동기 처리, 모니터링 | Spring Boot · Kafka · Redis · ELK |
